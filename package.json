@@ -1,0 +1,50 @@
+{
+  "name": "@reneturcios/og-check",
+  "version": "1.0.0",
+  "description": "Audit a page's Open Graph and Twitter card tags before you share the link: what is missing, what is broken, what the preview will look like. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "og-check": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/og-check.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/og-check#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/og-check/issues"
+  },
+  "keywords": [
+    "open-graph",
+    "og",
+    "twitter-card",
+    "meta-tags",
+    "seo",
+    "social-sharing",
+    "cli",
+    "developer-tools",
+    "audit",
+    "claude-code",
+    "cursor"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
